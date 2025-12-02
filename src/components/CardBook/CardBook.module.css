@@ -1,0 +1,75 @@
+.card {
+    width: auto;
+    padding: 16px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    height: 95%;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card .img {
+    width: 100%;
+    min-height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    cursor: pointer;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.3;
+}
+
+.author {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+}
+
+.ratingRow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.countUsers {
+    color: #666666;
+    font-size: 15px;
+    margin-left: 5px;
+}
+
+.star {
+    color: #f4b400;
+    font-size: 18px;
+}
+
+.score {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.purchases {
+    font-size: 14px;
+    color: #777;
+}
